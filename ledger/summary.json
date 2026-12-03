@@ -1,47 +1,47 @@
 {
-  "updated_utc": "2026-12-02 17:03:40",
+  "updated_utc": "2026-12-03 21:12:33",
   "model_version": "tcn-2026-11-30",
   "model_trained_through": "2026-11-30",
   "strategies": [
     {
       "strategy": "TCN + risk map",
-      "days": 22,
-      "total_return": -0.014709294867041423,
+      "days": 23,
+      "total_return": -0.013220510828947485,
       "best_day": 0.015174464572888003,
       "worst_day": -0.023845777825705156,
-      "hit_rate": 0.4090909090909091
+      "hit_rate": 0.43478260869565216
     },
     {
       "strategy": "Vol-scaled long",
-      "days": 22,
-      "total_return": -0.014709294867041423,
+      "days": 23,
+      "total_return": -0.013220510828947485,
       "best_day": 0.015174464572888003,
       "worst_day": -0.023845777825705156,
-      "hit_rate": 0.4090909090909091
+      "hit_rate": 0.43478260869565216
     },
     {
       "strategy": "Buy & hold",
-      "days": 22,
-      "total_return": -0.016342034333553523,
+      "days": 23,
+      "total_return": -0.014259905478269386,
       "best_day": 0.04521611311502266,
       "worst_day": -0.04061596444393889,
-      "hit_rate": 0.4090909090909091
+      "hit_rate": 0.43478260869565216
     }
   ],
   "first_scored": "2026-11-02",
-  "last_scored": "2026-12-01",
-  "latest_decision_date": "2026-12-01",
+  "last_scored": "2026-12-02",
+  "latest_decision_date": "2026-12-02",
   "current_positions": [
     {
       "ticker": "SPY",
       "strategy": "TCN + risk map",
-      "weight": 0.348015,
-      "p_up": 0.548968
+      "weight": 0.36587,
+      "p_up": 0.54804
     },
     {
       "ticker": "SPY",
       "strategy": "Vol-scaled long",
-      "weight": 0.348015,
+      "weight": 0.36587,
       "p_up": null
     },
     {
@@ -53,13 +53,13 @@
     {
       "ticker": "QQQ",
       "strategy": "TCN + risk map",
-      "weight": 0.225202,
-      "p_up": 0.550762
+      "weight": 0.236258,
+      "p_up": 0.550168
     },
     {
       "ticker": "QQQ",
       "strategy": "Vol-scaled long",
-      "weight": 0.225202,
+      "weight": 0.236258,
       "p_up": null
     },
     {
@@ -71,13 +71,13 @@
     {
       "ticker": "XIU.TO",
       "strategy": "TCN + risk map",
-      "weight": 0.537016,
-      "p_up": 0.553931
+      "weight": 0.536807,
+      "p_up": 0.554057
     },
     {
       "ticker": "XIU.TO",
       "strategy": "Vol-scaled long",
-      "weight": 0.537016,
+      "weight": 0.536807,
       "p_up": null
     },
     {
@@ -89,13 +89,13 @@
     {
       "ticker": "XEQT.TO",
       "strategy": "TCN + risk map",
-      "weight": 0.429818,
-      "p_up": 0.554274
+      "weight": 0.4512,
+      "p_up": 0.553742
     },
     {
       "ticker": "XEQT.TO",
       "strategy": "Vol-scaled long",
-      "weight": 0.429818,
+      "weight": 0.4512,
       "p_up": null
     },
     {

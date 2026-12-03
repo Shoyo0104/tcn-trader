@@ -1,24 +1,24 @@
 # Market insights
 
-- **run_utc:** 2026-12-02 17:03
-- **commit:** 277b56c
-- **as_of:** 2026-12-02
+- **run_utc:** 2026-12-03 21:12
+- **commit:** 0d8172b
+- **as_of:** 2026-12-03
 - **market:** SPY
-- **regime_test_period:** 2015-01-02 -> 2026-12-02
+- **regime_test_period:** 2015-01-02 -> 2026-12-03
 
 ## Today
 
-Market regime (SPY) as of 2026-12-02: **Elevated** (confidence 98%, 17 trading days so far; stretches of this regime have lasted ~13 days on average).
+Market regime (SPY) as of 2026-12-03: **Elevated** (confidence 98%, 18 trading days so far; stretches of this regime have lasted ~13 days on average).
 
 Historically, 38% of Elevated days were still Elevated 21 trading days later.
 
-**SPY**: volatility forecast for the next 5 days 20% (higher than 82% of the last 10 years). In past Elevated periods (663 days in 36 separate episodes since 2015), the next 21 days averaged +2.4%, were up 80% of the time, and fell more than 5% 7% of the time; the worst 10% of 5-day moves were below -2.8%.
+**SPY**: volatility forecast for the next 5 days 18% (higher than 77% of the last 10 years). In past Elevated periods (664 days in 36 separate episodes since 2015), the next 21 days averaged +2.4%, were up 80% of the time, and fell more than 5% 7% of the time; the worst 10% of 5-day moves were below -2.8%.
 
-**XIU.TO**: volatility forecast for the next 5 days 15% (higher than 82% of the last 10 years). In past Elevated periods (651 days in 36 separate episodes since 2015), the next 21 days averaged +1.9%, were up 73% of the time, and fell more than 5% 4% of the time; the worst 10% of 5-day moves were below -2.1%.
+**XIU.TO**: volatility forecast for the next 5 days 14% (higher than 78% of the last 10 years). In past Elevated periods (652 days in 36 separate episodes since 2015), the next 21 days averaged +1.9%, were up 73% of the time, and fell more than 5% 4% of the time; the worst 10% of 5-day moves were below -2.1%.
 
-**QQQ**: volatility forecast for the next 5 days 29% (higher than 85% of the last 10 years). In past Elevated periods (663 days in 36 separate episodes since 2015), the next 21 days averaged +3.2%, were up 78% of the time, and fell more than 5% 10% of the time; the worst 10% of 5-day moves were below -3.5%.
+**QQQ**: volatility forecast for the next 5 days 28% (higher than 82% of the last 10 years). In past Elevated periods (664 days in 36 separate episodes since 2015), the next 21 days averaged +3.2%, were up 78% of the time, and fell more than 5% 10% of the time; the worst 10% of 5-day moves were below -3.5%.
 
-**XEQT.TO**: volatility forecast for the next 5 days 14% (higher than 72% of the last 10 years). In past Elevated periods (438 days in 36 separate episodes since 2015), the next 21 days averaged +1.6%, were up 73% of the time, and fell more than 5% 7% of the time; the worst 10% of 5-day moves were below -2.2%.
+**XEQT.TO**: volatility forecast for the next 5 days 15% (higher than 78% of the last 10 years). In past Elevated periods (439 days in 36 separate episodes since 2015), the next 21 days averaged +1.6%, were up 73% of the time, and fell more than 5% 7% of the time; the worst 10% of 5-day moves were below -2.2%.
 
 How much evidence: overlapping 21-day windows are not independent, so the episode count, not the day count, is closer to the real sample size. Treat regime statistics built on few episodes as rough.
 
@@ -28,7 +28,7 @@ How much evidence: overlapping 21-day windows are not independent, so the episod
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | Calm | 957 | 54 | 31.9% | 11 | 0.4% | 1.0% | 64.1% | 5.0% | 11.3% | -1.5% | 2.4% |
 | Normal | 1004 | 65 | 33.5% | 10 | 0.7% | 1.4% | 65.3% | 8.0% | 13.7% | -2.1% | 5.7% |
-| Elevated | 663 | 36 | 22.1% | 13 | 2.4% | 3.0% | 79.8% | 6.8% | 16.3% | -2.8% | 8.1% |
+| Elevated | 664 | 36 | 22.1% | 13 | 2.4% | 3.0% | 79.8% | 6.8% | 16.3% | -2.8% | 8.0% |
 | Stressed | 373 | 9 | 12.4% | 37 | 2.0% | 2.9% | 64.6% | 15.0% | 24.2% | -3.8% | 14.7% |
 
 ## Regime profiles (latest fit)
@@ -36,7 +36,7 @@ How much evidence: overlapping 21-day windows are not independent, so the episod
 | | typical_vol | typical_3m_return | typical_drawdown |
 |---|---|---|---|
 | Calm | 9.4% | +6.4% | -0.4% |
-| Normal | 11.6% | +5.0% | -2.8% |
+| Normal | 11.6% | +5.1% | -2.8% |
 | Elevated | 20.2% | +1.2% | -7.0% |
 | Stressed | 28.0% | -5.7% | -15.8% |
 

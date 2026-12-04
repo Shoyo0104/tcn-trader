@@ -1,7 +1,7 @@
 # Market insights
 
-- **run_utc:** 2026-12-03 21:12
-- **commit:** 0d8172b
+- **run_utc:** 2026-12-04 10:50
+- **commit:** 8376189
 - **as_of:** 2026-12-03
 - **market:** SPY
 - **regime_test_period:** 2015-01-02 -> 2026-12-03

@@ -10,16 +10,16 @@
 
 ## Paper trading
 
-Scored days: 2026-11-02 to 2026-12-02.
-- TCN + risk map: -1.32% over 23 day(s); worst day -2.38%
-- Vol-scaled long: -1.32% over 23 day(s); worst day -2.38%
-- Buy & hold: -1.43% over 23 day(s); worst day -4.06%
+Scored days: 2026-11-02 to 2026-12-03.
+- TCN + risk map: -1.23% over 24 day(s); worst day -2.38%
+- Vol-scaled long: -1.23% over 24 day(s); worst day -2.38%
+- Buy & hold: -1.11% over 24 day(s); worst day -4.06%
 
-**Positions for the next session** (decided from the 2026-12-02 close, model tcn-2026-11-30):
+**Positions for the next session** (decided from the 2026-12-03 close, model tcn-2026-11-30):
 
-- SPY: TCN 37% invested (P(up) 54.8%) · vol-scaled 37% · buy & hold 100%
-- QQQ: TCN 24% invested (P(up) 55.0%) · vol-scaled 24% · buy & hold 100%
-- XIU.TO: TCN 54% invested (P(up) 55.4%) · vol-scaled 54% · buy & hold 100%
-- XEQT.TO: TCN 45% invested (P(up) 55.4%) · vol-scaled 45% · buy & hold 100%
+- SPY: TCN 38% invested (P(up) 54.8%) · vol-scaled 38% · buy & hold 100%
+- QQQ: TCN 25% invested (P(up) 55.1%) · vol-scaled 25% · buy & hold 100%
+- XIU.TO: TCN 56% invested (P(up) 55.4%) · vol-scaled 56% · buy & hold 100%
+- XEQT.TO: TCN 47% invested (P(up) 55.4%) · vol-scaled 47% · buy & hold 100%
 
 _Paper trading only. Statistics are out-of-sample; small episode counts mean rough estimates._

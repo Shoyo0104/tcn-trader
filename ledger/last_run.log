@@ -1,22 +1,22 @@
 Data:
-  SPY      2005-01-03 -> 2026-12-10 (5520 days)
-  QQQ      2005-01-03 -> 2026-12-10 (5520 days)
-  XIU.TO   2005-01-04 -> 2026-12-10 (5509 days)
-  XEQT.TO  2019-08-14 -> 2026-12-10 (1840 days)
+  SPY      2005-01-03 -> 2026-12-11 (5521 days)
+  QQQ      2005-01-03 -> 2026-12-11 (5521 days)
+  XIU.TO   2005-01-04 -> 2026-12-11 (5510 days)
+  XEQT.TO  2019-08-14 -> 2026-12-11 (1841 days)
 
 Scored 12 positions; logged 12 new positions. Model: tcn-2026-11-30
-  TCN + risk map    29 days  total -2.76%
-  Vol-scaled long   29 days  total -2.76%
-  Buy & hold        29 days  total -4.90%
-  next day SPY      TCN + risk map   weight 0.38  p_up 0.550
-  next day SPY      Vol-scaled long  weight 0.38
+  TCN + risk map    30 days  total -2.73%
+  Vol-scaled long   30 days  total -2.73%
+  Buy & hold        30 days  total -4.66%
+  next day SPY      TCN + risk map   weight 0.40  p_up 0.551
+  next day SPY      Vol-scaled long  weight 0.40
   next day SPY      Buy & hold       weight 1.00
-  next day QQQ      TCN + risk map   weight 0.26  p_up 0.552
-  next day QQQ      Vol-scaled long  weight 0.26
+  next day QQQ      TCN + risk map   weight 0.27  p_up 0.553
+  next day QQQ      Vol-scaled long  weight 0.27
   next day QQQ      Buy & hold       weight 1.00
-  next day XIU.TO   TCN + risk map   weight 0.56  p_up 0.557
-  next day XIU.TO   Vol-scaled long  weight 0.56
+  next day XIU.TO   TCN + risk map   weight 0.58  p_up 0.557
+  next day XIU.TO   Vol-scaled long  weight 0.58
   next day XIU.TO   Buy & hold       weight 1.00
-  next day XEQT.TO  TCN + risk map   weight 0.48  p_up 0.556
-  next day XEQT.TO  Vol-scaled long  weight 0.48
+  next day XEQT.TO  TCN + risk map   weight 0.51  p_up 0.556
+  next day XEQT.TO  Vol-scaled long  weight 0.51
   next day XEQT.TO  Buy & hold       weight 1.00

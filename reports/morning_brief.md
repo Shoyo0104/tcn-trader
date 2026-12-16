@@ -1,12 +1,12 @@
 # TCN Trader morning brief
 
-## Market (as of the 2026-12-15 close)
+## Market (as of the 2026-12-14 close)
 
-- **Regime: Elevated** (98% confidence, day 26). Stretches like this last ~13 trading days; 38% were still Elevated 21 days later.
-- **SPY**: next-week volatility forecast 24% (higher than 88% of the last 10 years). After past Elevated days (36 episodes): next 21 days averaged +2.4%, fell over 5% in 7% of cases.
-- **XIU.TO**: next-week volatility forecast 16% (higher than 85% of the last 10 years). After past Elevated days (36 episodes): next 21 days averaged +1.8%, fell over 5% in 4% of cases.
-- **QQQ**: next-week volatility forecast 30% (higher than 86% of the last 10 years). After past Elevated days (36 episodes): next 21 days averaged +3.1%, fell over 5% in 10% of cases.
-- **XEQT.TO**: next-week volatility forecast 18% (higher than 86% of the last 10 years). After past Elevated days (36 episodes): next 21 days averaged +1.5%, fell over 5% in 7% of cases.
+- **Regime: Elevated** (98% confidence, day 25). Stretches like this last ~14 trading days; 36% were still Elevated 21 days later.
+- **SPY**: next-week volatility forecast 27% (higher than 92% of the last 10 years). After past Elevated days (37 episodes): next 21 days averaged +2.2%, fell over 5% in 8% of cases.
+- **XIU.TO**: next-week volatility forecast 18% (higher than 89% of the last 10 years). After past Elevated days (37 episodes): next 21 days averaged +1.8%, fell over 5% in 4% of cases.
+- **QQQ**: next-week volatility forecast 36% (higher than 91% of the last 10 years). After past Elevated days (37 episodes): next 21 days averaged +3.0%, fell over 5% in 11% of cases.
+- **XEQT.TO**: next-week volatility forecast 21% (higher than 92% of the last 10 years). After past Elevated days (37 episodes): next 21 days averaged +1.4%, fell over 5% in 8% of cases.
 
 ## Paper trading
 

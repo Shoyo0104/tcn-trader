@@ -1,47 +1,47 @@
 {
-  "updated_utc": "2026-12-17 01:56:35",
+  "updated_utc": "2026-12-18 01:00:50",
   "model_version": "tcn-2026-11-30",
   "model_trained_through": "2026-11-30",
   "strategies": [
     {
       "strategy": "TCN + risk map",
-      "days": 32,
-      "total_return": -0.03531289410743699,
+      "days": 34,
+      "total_return": -0.022543190670853086,
       "best_day": 0.015174464572888003,
       "worst_day": -0.023845777825705156,
-      "hit_rate": 0.4375
+      "hit_rate": 0.47058823529411764
     },
     {
       "strategy": "Vol-scaled long",
-      "days": 32,
-      "total_return": -0.03531289410743699,
+      "days": 34,
+      "total_return": -0.022543190670853086,
       "best_day": 0.015174464572888003,
       "worst_day": -0.023845777825705156,
-      "hit_rate": 0.4375
+      "hit_rate": 0.47058823529411764
     },
     {
       "strategy": "Buy & hold",
-      "days": 32,
-      "total_return": -0.06502225445233545,
+      "days": 34,
+      "total_return": -0.03736497997966681,
       "best_day": 0.04521611311502266,
       "worst_day": -0.04061596444393889,
-      "hit_rate": 0.4375
+      "hit_rate": 0.47058823529411764
     }
   ],
   "first_scored": "2026-11-02",
-  "last_scored": "2026-12-15",
-  "latest_decision_date": "2026-12-16",
+  "last_scored": "2026-12-17",
+  "latest_decision_date": "2026-12-17",
   "current_positions": [
     {
       "ticker": "XIU.TO",
       "strategy": "TCN + risk map",
-      "weight": 0.648435,
-      "p_up": 0.556452
+      "weight": 0.658749,
+      "p_up": 0.557357
     },
     {
       "ticker": "XIU.TO",
       "strategy": "Vol-scaled long",
-      "weight": 0.648435,
+      "weight": 0.658749,
       "p_up": null
     },
     {
@@ -53,13 +53,13 @@
     {
       "ticker": "XEQT.TO",
       "strategy": "TCN + risk map",
-      "weight": 0.542522,
-      "p_up": 0.557208
+      "weight": 0.499584,
+      "p_up": 0.558167
     },
     {
       "ticker": "XEQT.TO",
       "strategy": "Vol-scaled long",
-      "weight": 0.542522,
+      "weight": 0.499584,
       "p_up": null
     },
     {

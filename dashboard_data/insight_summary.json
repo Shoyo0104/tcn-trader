@@ -1,1 +1,1 @@
-[{"as_of":"2026-12-16","market":"SPY","regime":"Elevated","regime_prob":0.9758711332439424,"days_in_regime":27,"avg_run_days":12.942307692307692,"p_same_regime_21d":0.3803680981595092,"test_start":"2015-01-02","regime_days_total":3007,"run":"2026-12-18 01:00"}]
+[{"as_of":"2026-12-18","market":"SPY","regime":"Elevated","regime_prob":0.9735952337875963,"days_in_regime":29,"avg_run_days":12.98076923076923,"p_same_regime_21d":0.382262996941896,"test_start":"2015-01-02","regime_days_total":3009,"run":"2026-12-19 00:54"}]

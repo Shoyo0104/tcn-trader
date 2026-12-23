@@ -1,7 +1,7 @@
 # Market insights
 
-- **run_utc:** 2026-12-22 02:53
-- **commit:** a7ae8a5
+- **run_utc:** 2026-12-23 01:46
+- **commit:** 0b7c51e
 - **as_of:** 2026-12-21
 - **market:** SPY
 - **regime_test_period:** 2015-01-02 -> 2026-12-21
@@ -14,11 +14,11 @@ Historically, 38% of Elevated days were still Elevated 21 trading days later.
 
 **SPY**: volatility forecast for the next 5 days 20% (higher than 82% of the last 10 years). In past Elevated periods (676 days in 36 separate episodes since 2015), the next 21 days averaged +2.4%, were up 79% of the time, and fell more than 5% 7% of the time; the worst 10% of 5-day moves were below -2.9%.
 
-**XIU.TO**: volatility forecast for the next 5 days 15% (higher than 82% of the last 10 years). In past Elevated periods (664 days in 36 separate episodes since 2015), the next 21 days averaged +1.8%, were up 73% of the time, and fell more than 5% 4% of the time; the worst 10% of 5-day moves were below -2.1%.
-
 **QQQ**: volatility forecast for the next 5 days 28% (higher than 82% of the last 10 years). In past Elevated periods (676 days in 36 separate episodes since 2015), the next 21 days averaged +3.1%, were up 78% of the time, and fell more than 5% 10% of the time; the worst 10% of 5-day moves were below -3.5%.
 
-**XEQT.TO**: volatility forecast for the next 5 days 16% (higher than 78% of the last 10 years). In past Elevated periods (451 days in 36 separate episodes since 2015), the next 21 days averaged +1.5%, were up 72% of the time, and fell more than 5% 7% of the time; the worst 10% of 5-day moves were below -2.2%.
+**XIU.TO**: volatility forecast for the next 5 days 13% (higher than 75% of the last 10 years). In past Elevated periods (664 days in 36 separate episodes since 2015), the next 21 days averaged +1.8%, were up 73% of the time, and fell more than 5% 4% of the time; the worst 10% of 5-day moves were below -2.1%.
+
+**XEQT.TO**: volatility forecast for the next 5 days 14% (higher than 74% of the last 10 years). In past Elevated periods (451 days in 36 separate episodes since 2015), the next 21 days averaged +1.5%, were up 72% of the time, and fell more than 5% 7% of the time; the worst 10% of 5-day moves were below -2.2%.
 
 How much evidence: overlapping 21-day windows are not independent, so the episode count, not the day count, is closer to the real sample size. Treat regime statistics built on few episodes as rough.
 

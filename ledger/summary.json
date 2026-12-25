@@ -1,47 +1,47 @@
 {
-  "updated_utc": "2026-12-24 01:56:10",
+  "updated_utc": "2026-12-25 01:51:44",
   "model_version": "tcn-2026-11-30",
   "model_trained_through": "2026-11-30",
   "strategies": [
     {
       "strategy": "TCN + risk map",
-      "days": 38,
-      "total_return": -0.008775058150885529,
+      "days": 39,
+      "total_return": -0.006351657931983445,
       "best_day": 0.015174464572888003,
       "worst_day": -0.023845777825705156,
-      "hit_rate": 0.5
+      "hit_rate": 0.5128205128205128
     },
     {
       "strategy": "Vol-scaled long",
-      "days": 38,
-      "total_return": -0.008775058150885529,
+      "days": 39,
+      "total_return": -0.006351657931983445,
       "best_day": 0.015174464572888003,
       "worst_day": -0.023845777825705156,
-      "hit_rate": 0.5
+      "hit_rate": 0.5128205128205128
     },
     {
       "strategy": "Buy & hold",
-      "days": 38,
-      "total_return": -0.009250556296616752,
+      "days": 39,
+      "total_return": -0.0031196722151504153,
       "best_day": 0.04521611311502266,
       "worst_day": -0.04061596444393889,
-      "hit_rate": 0.5
+      "hit_rate": 0.5128205128205128
     }
   ],
   "first_scored": "2026-11-02",
-  "last_scored": "2026-12-23",
-  "latest_decision_date": "2026-12-23",
+  "last_scored": "2026-12-24",
+  "latest_decision_date": "2026-12-24",
   "current_positions": [
     {
       "ticker": "XIU.TO",
       "strategy": "TCN + risk map",
-      "weight": 0.716933,
-      "p_up": 0.559398
+      "weight": 0.733478,
+      "p_up": 0.559101
     },
     {
       "ticker": "XIU.TO",
       "strategy": "Vol-scaled long",
-      "weight": 0.716933,
+      "weight": 0.733478,
       "p_up": null
     },
     {
@@ -53,13 +53,13 @@
     {
       "ticker": "XEQT.TO",
       "strategy": "TCN + risk map",
-      "weight": 0.573969,
-      "p_up": 0.558586
+      "weight": 0.595333,
+      "p_up": 0.557482
     },
     {
       "ticker": "XEQT.TO",
       "strategy": "Vol-scaled long",
-      "weight": 0.573969,
+      "weight": 0.595333,
       "p_up": null
     },
     {

@@ -1,69 +1,69 @@
 {
-  "updated_utc": "2026-12-29 04:01:41",
+  "updated_utc": "2026-12-30 02:16:30",
   "model_version": "tcn-2026-11-30",
   "model_trained_through": "2026-11-30",
   "strategies": [
     {
       "strategy": "TCN + risk map",
-      "days": 40,
-      "total_return": -0.008062557144653537,
+      "days": 41,
+      "total_return": -0.0074192104102146494,
       "best_day": 0.015174464572888003,
       "worst_day": -0.023845777825705156,
-      "hit_rate": 0.5
+      "hit_rate": 0.5121951219512195
     },
     {
       "strategy": "Vol-scaled long",
-      "days": 40,
-      "total_return": -0.008062557144653537,
+      "days": 41,
+      "total_return": -0.0074192104102146494,
       "best_day": 0.015174464572888003,
       "worst_day": -0.023845777825705156,
-      "hit_rate": 0.5
+      "hit_rate": 0.5121951219512195
     },
     {
       "strategy": "Buy & hold",
-      "days": 40,
-      "total_return": -0.0055398745247352554,
+      "days": 41,
+      "total_return": -0.004679027570131167,
       "best_day": 0.04521611311502266,
       "worst_day": -0.04061596444393889,
-      "hit_rate": 0.5
+      "hit_rate": 0.5121951219512195
     }
   ],
   "first_scored": "2026-11-02",
-  "last_scored": "2026-12-28",
-  "latest_decision_date": "2026-12-28",
+  "last_scored": "2026-12-29",
+  "latest_decision_date": "2026-12-29",
   "current_positions": [
     {
-      "ticker": "SPY",
+      "ticker": "XIU.TO",
       "strategy": "TCN + risk map",
-      "weight": 0.458719,
-      "p_up": 0.552417
+      "weight": 0.768783,
+      "p_up": 0.558093
     },
     {
-      "ticker": "SPY",
+      "ticker": "XIU.TO",
       "strategy": "Vol-scaled long",
-      "weight": 0.458719,
+      "weight": 0.768783,
       "p_up": null
     },
     {
-      "ticker": "SPY",
+      "ticker": "XIU.TO",
       "strategy": "Buy & hold",
       "weight": 1.0,
       "p_up": null
     },
     {
-      "ticker": "QQQ",
+      "ticker": "XEQT.TO",
       "strategy": "TCN + risk map",
-      "weight": 0.330463,
-      "p_up": 0.551985
+      "weight": 0.625849,
+      "p_up": 0.558224
     },
     {
-      "ticker": "QQQ",
+      "ticker": "XEQT.TO",
       "strategy": "Vol-scaled long",
-      "weight": 0.330463,
+      "weight": 0.625849,
       "p_up": null
     },
     {
-      "ticker": "QQQ",
+      "ticker": "XEQT.TO",
       "strategy": "Buy & hold",
       "weight": 1.0,
       "p_up": null

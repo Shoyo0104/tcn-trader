@@ -1,7 +1,7 @@
 # Market insights
 
-- **run_utc:** 2026-12-29 04:01
-- **commit:** d867231
+- **run_utc:** 2026-12-30 02:16
+- **commit:** 2892012
 - **as_of:** 2026-12-28
 - **market:** SPY
 - **regime_test_period:** 2015-01-02 -> 2026-12-28
@@ -12,13 +12,13 @@ Market regime (SPY) as of 2026-12-28: **Normal** (confidence 50%, 1 trading days
 
 Historically, 43% of Normal days were still Normal 21 trading days later.
 
-**XEQT.TO**: volatility forecast for the next 5 days 12% (higher than 62% of the last 10 years). In past Normal periods (612 days in 65 separate episodes since 2015), the next 21 days averaged +1.1%, were up 71% of the time, and fell more than 5% 4% of the time; the worst 10% of 5-day moves were below -1.4%.
-
-**XIU.TO**: volatility forecast for the next 5 days 13% (higher than 73% of the last 10 years). In past Normal periods (983 days in 65 separate episodes since 2015), the next 21 days averaged +0.9%, were up 66% of the time, and fell more than 5% 4% of the time; the worst 10% of 5-day moves were below -1.8%.
+**SPY**: volatility forecast for the next 5 days 13% (higher than 59% of the last 10 years). In past Normal periods (1004 days in 65 separate episodes since 2015), the next 21 days averaged +0.7%, were up 65% of the time, and fell more than 5% 8% of the time; the worst 10% of 5-day moves were below -2.1%.
 
 **QQQ**: volatility forecast for the next 5 days 20% (higher than 63% of the last 10 years). In past Normal periods (1004 days in 65 separate episodes since 2015), the next 21 days averaged +0.9%, were up 62% of the time, and fell more than 5% 12% of the time; the worst 10% of 5-day moves were below -2.8%.
 
-**SPY**: volatility forecast for the next 5 days 13% (higher than 59% of the last 10 years). In past Normal periods (1004 days in 65 separate episodes since 2015), the next 21 days averaged +0.7%, were up 65% of the time, and fell more than 5% 8% of the time; the worst 10% of 5-day moves were below -2.1%.
+**XIU.TO**: volatility forecast for the next 5 days 12% (higher than 67% of the last 10 years). In past Normal periods (983 days in 65 separate episodes since 2015), the next 21 days averaged +0.9%, were up 66% of the time, and fell more than 5% 4% of the time; the worst 10% of 5-day moves were below -1.8%.
+
+**XEQT.TO**: volatility forecast for the next 5 days 9% (higher than 34% of the last 10 years). In past Normal periods (612 days in 65 separate episodes since 2015), the next 21 days averaged +1.1%, were up 71% of the time, and fell more than 5% 4% of the time; the worst 10% of 5-day moves were below -1.4%.
 
 How much evidence: overlapping 21-day windows are not independent, so the episode count, not the day count, is closer to the real sample size. Treat regime statistics built on few episodes as rough.
 

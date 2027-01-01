@@ -1,75 +1,75 @@
 {
   "summary": {
-    "as_of": "2026-12-29",
+    "as_of": "2026-12-30",
     "market": "SPY",
     "regime": "Normal",
-    "regime_prob": 0.6794258882999831,
-    "days_in_regime": 2,
+    "regime_prob": 0.8167401535925644,
+    "days_in_regime": 3,
     "avg_run_days": 10.141414141414142,
     "p_same_regime_21d": 0.42729083665338646,
     "test_start": "2015-01-02",
-    "regime_days_total": 3015
+    "regime_days_total": 3016
   },
   "tickers": [
     {
       "ticker": "SPY",
-      "as_of_close": "2026-12-29",
-      "vol_now": 0.20792507035519178,
-      "vol_forecast_5d": 0.12504757394810007,
-      "vol_forecast_5d_gbm": 0.1457792991341906,
-      "vol_pctile": 0.5500598324690865,
+      "as_of_close": "2026-12-30",
+      "vol_now": 0.2027241991472738,
+      "vol_forecast_5d": 0.16380826955622832,
+      "vol_forecast_5d_gbm": 0.19145128731752184,
+      "vol_pctile": 0.7120063821300359,
       "regime": "Normal",
       "regime_days_hist": 1004,
       "regime_episodes": 65,
-      "fwd21_mean": 0.006992365315248343,
+      "fwd21_mean": 0.0069923710047807746,
       "p_up_21d": 0.649402390438247,
       "p_drop5_21d": 0.08266932270916334,
-      "q10_5d": -0.02086320041206043
+      "q10_5d": -0.020863168713022847
     },
     {
       "ticker": "QQQ",
-      "as_of_close": "2026-12-29",
-      "vol_now": 0.28925271477466297,
-      "vol_forecast_5d": 0.18107570311991483,
-      "vol_forecast_5d_gbm": 0.21048587163495286,
-      "vol_pctile": 0.5596330275229358,
+      "as_of_close": "2026-12-30",
+      "vol_now": 0.2776239021726738,
+      "vol_forecast_5d": 0.22238542689428903,
+      "vol_forecast_5d_gbm": 0.24787471752352805,
+      "vol_pctile": 0.7012365376944555,
       "regime": "Normal",
       "regime_days_hist": 1004,
       "regime_episodes": 65,
-      "fwd21_mean": 0.009163260136950915,
+      "fwd21_mean": 0.009163262052749322,
       "p_up_21d": 0.6235059760956175,
       "p_drop5_21d": 0.12450199203187251,
-      "q10_5d": -0.028167262670524457
+      "q10_5d": -0.028167304954503633
     },
     {
       "ticker": "XIU.TO",
-      "as_of_close": "2026-12-30",
-      "vol_now": 0.12602022166342267,
-      "vol_forecast_5d": 0.1269492529942624,
-      "vol_forecast_5d_gbm": 0.11754787225348468,
-      "vol_pctile": 0.722444089456869,
+      "as_of_close": "2026-12-31",
+      "vol_now": 0.1228359077787367,
+      "vol_forecast_5d": 0.14192371660787573,
+      "vol_forecast_5d_gbm": 0.13803102326178096,
+      "vol_pctile": 0.78314696485623,
       "regime": "Normal",
       "regime_days_hist": 983,
       "regime_episodes": 65,
-      "fwd21_mean": 0.00914846341997113,
+      "fwd21_mean": 0.009148461483587935,
       "p_up_21d": 0.6571719226856562,
       "p_drop5_21d": 0.04069175991861648,
-      "q10_5d": -0.017750955034446635
+      "q10_5d": -0.01775129998832443
     },
     {
       "ticker": "XEQT.TO",
-      "as_of_close": "2026-12-30",
-      "vol_now": 0.15916196284650608,
-      "vol_forecast_5d": 0.12485865479351264,
-      "vol_forecast_5d_gbm": 0.14044688414409176,
-      "vol_pctile": 0.6540600667408232,
+      "as_of_close": "2026-12-31",
+      "vol_now": 0.1482703232350751,
+      "vol_forecast_5d": 0.13685132810981657,
+      "vol_forecast_5d_gbm": 0.13424106054950474,
+      "vol_pctile": 0.7048360200111173,
       "regime": "Normal",
       "regime_days_hist": 612,
       "regime_episodes": 65,
-      "fwd21_mean": 0.010566359695177137,
+      "fwd21_mean": 0.010566362542545494,
       "p_up_21d": 0.7124183006535948,
       "p_drop5_21d": 0.0392156862745098,
-      "q10_5d": -0.01424283787630154
+      "q10_5d": -0.014242764407837193
     }
   ]
 }

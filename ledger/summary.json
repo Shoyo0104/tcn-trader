@@ -1,12 +1,12 @@
 {
-  "updated_utc": "2027-01-01 02:10:26",
+  "updated_utc": "2027-01-02 02:13:53",
   "model_version": "tcn-2026-11-30",
   "model_trained_through": "2026-11-30",
   "strategies": [
     {
       "strategy": "TCN + risk map",
       "days": 43,
-      "total_return": -0.016208421709444587,
+      "total_return": -0.016452878540422655,
       "best_day": 0.015174464572888003,
       "worst_day": -0.023845777825705156,
       "hit_rate": 0.46511627906976744
@@ -14,7 +14,7 @@
     {
       "strategy": "Vol-scaled long",
       "days": 43,
-      "total_return": -0.016208421709444587,
+      "total_return": -0.016452878540422655,
       "best_day": 0.015174464572888003,
       "worst_day": -0.023845777825705156,
       "hit_rate": 0.46511627906976744
@@ -22,7 +22,7 @@
     {
       "strategy": "Buy & hold",
       "days": 43,
-      "total_return": -0.01984239777132002,
+      "total_return": -0.022149624578517546,
       "best_day": 0.04521611311502266,
       "worst_day": -0.04061596444393889,
       "hit_rate": 0.46511627906976744
@@ -64,6 +64,42 @@
     },
     {
       "ticker": "XEQT.TO",
+      "strategy": "Buy & hold",
+      "weight": 1.0,
+      "p_up": null
+    },
+    {
+      "ticker": "SPY",
+      "strategy": "TCN + risk map",
+      "weight": 0.506818,
+      "p_up": 0.551104
+    },
+    {
+      "ticker": "SPY",
+      "strategy": "Vol-scaled long",
+      "weight": 0.506818,
+      "p_up": null
+    },
+    {
+      "ticker": "SPY",
+      "strategy": "Buy & hold",
+      "weight": 1.0,
+      "p_up": null
+    },
+    {
+      "ticker": "QQQ",
+      "strategy": "TCN + risk map",
+      "weight": 0.371469,
+      "p_up": 0.548927
+    },
+    {
+      "ticker": "QQQ",
+      "strategy": "Vol-scaled long",
+      "weight": 0.371469,
+      "p_up": null
+    },
+    {
+      "ticker": "QQQ",
       "strategy": "Buy & hold",
       "weight": 1.0,
       "p_up": null

@@ -1,24 +1,24 @@
 # Market insights
 
-- **run_utc:** 2027-01-01 02:10
-- **commit:** cf953b7
-- **as_of:** 2026-12-30
+- **run_utc:** 2027-01-02 02:14
+- **commit:** 46321eb
+- **as_of:** 2026-12-31
 - **market:** SPY
-- **regime_test_period:** 2015-01-02 -> 2026-12-30
+- **regime_test_period:** 2015-01-02 -> 2026-12-31
 
 ## Today
 
-Market regime (SPY) as of 2026-12-30: **Normal** (confidence 82%, 3 trading days so far; stretches of this regime have lasted ~10 days on average).
+Market regime (SPY) as of 2026-12-31: **Normal** (confidence 94%, 5 trading days so far; stretches of this regime have lasted ~10 days on average).
 
-Historically, 43% of Normal days were still Normal 21 trading days later.
+Historically, 42% of Normal days were still Normal 21 trading days later.
 
-**SPY**: volatility forecast for the next 5 days 16% (higher than 71% of the last 10 years). In past Normal periods (1004 days in 65 separate episodes since 2015), the next 21 days averaged +0.7%, were up 65% of the time, and fell more than 5% 8% of the time; the worst 10% of 5-day moves were below -2.1%.
+**SPY**: volatility forecast for the next 5 days 17% (higher than 74% of the last 10 years). In past Normal periods (1001 days in 63 separate episodes since 2015), the next 21 days averaged +0.8%, were up 65% of the time, and fell more than 5% 8% of the time; the worst 10% of 5-day moves were below -2.1%.
 
-**QQQ**: volatility forecast for the next 5 days 22% (higher than 70% of the last 10 years). In past Normal periods (1004 days in 65 separate episodes since 2015), the next 21 days averaged +0.9%, were up 62% of the time, and fell more than 5% 12% of the time; the worst 10% of 5-day moves were below -2.8%.
+**XIU.TO**: volatility forecast for the next 5 days 14% (higher than 78% of the last 10 years). In past Normal periods (978 days in 63 separate episodes since 2015), the next 21 days averaged +0.9%, were up 65% of the time, and fell more than 5% 4% of the time; the worst 10% of 5-day moves were below -1.8%.
 
-**XIU.TO**: volatility forecast for the next 5 days 14% (higher than 78% of the last 10 years). In past Normal periods (983 days in 65 separate episodes since 2015), the next 21 days averaged +0.9%, were up 66% of the time, and fell more than 5% 4% of the time; the worst 10% of 5-day moves were below -1.8%.
+**QQQ**: volatility forecast for the next 5 days 23% (higher than 71% of the last 10 years). In past Normal periods (1001 days in 63 separate episodes since 2015), the next 21 days averaged +1.0%, were up 62% of the time, and fell more than 5% 12% of the time; the worst 10% of 5-day moves were below -2.8%.
 
-**XEQT.TO**: volatility forecast for the next 5 days 14% (higher than 70% of the last 10 years). In past Normal periods (612 days in 65 separate episodes since 2015), the next 21 days averaged +1.1%, were up 71% of the time, and fell more than 5% 4% of the time; the worst 10% of 5-day moves were below -1.4%.
+**XEQT.TO**: volatility forecast for the next 5 days 14% (higher than 70% of the last 10 years). In past Normal periods (607 days in 63 separate episodes since 2015), the next 21 days averaged +1.1%, were up 70% of the time, and fell more than 5% 4% of the time; the worst 10% of 5-day moves were below -1.4%.
 
 How much evidence: overlapping 21-day windows are not independent, so the episode count, not the day count, is closer to the real sample size. Treat regime statistics built on few episodes as rough.
 
@@ -26,28 +26,28 @@ How much evidence: overlapping 21-day windows are not independent, so the episod
 
 | | days | episodes | share | avg_run_days | fwd21_mean | fwd21_median | p_up_21d | p_drop5_21d | fwd21_vol | q10_5d | p_drop3_5d |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Calm | 957 | 54 | 31.7% | 11 | 0.4% | 1.0% | 64.1% | 5.0% | 11.3% | -1.5% | 2.4% |
-| Normal | 1004 | 65 | 33.3% | 10 | 0.7% | 1.4% | 64.9% | 8.3% | 13.8% | -2.1% | 5.7% |
-| Elevated | 682 | 36 | 22.6% | 13 | 2.4% | 3.0% | 79.1% | 7.1% | 16.4% | -2.8% | 8.6% |
-| Stressed | 373 | 9 | 12.4% | 37 | 2.0% | 2.9% | 64.6% | 15.0% | 24.2% | -3.8% | 14.7% |
+| Calm | 983 | 54 | 32.6% | 12 | 0.4% | 1.0% | 64.3% | 5.1% | 11.5% | -1.5% | 2.6% |
+| Normal | 1001 | 63 | 33.2% | 10 | 0.8% | 1.4% | 64.6% | 8.3% | 13.7% | -2.1% | 5.6% |
+| Elevated | 674 | 37 | 22.3% | 14 | 2.2% | 3.0% | 78.4% | 7.7% | 17.2% | -3.0% | 9.9% |
+| Stressed | 359 | 9 | 11.9% | 36 | 2.3% | 3.3% | 66.3% | 14.2% | 22.9% | -3.3% | 12.5% |
 
 ## Regime profiles (latest fit)
 
 | | typical_vol | typical_3m_return | typical_drawdown |
 |---|---|---|---|
-| Calm | 9.4% | +6.4% | -0.4% |
-| Normal | 11.8% | +4.8% | -2.8% |
-| Elevated | 20.9% | +0.7% | -6.8% |
-| Stressed | 25.7% | -4.6% | -15.9% |
+| Calm | 9.4% | +6.5% | -0.4% |
+| Normal | 12.6% | +4.1% | -3.2% |
+| Elevated | 21.9% | -0.2% | -10.0% |
+| Stressed | 32.3% | -6.7% | -15.7% |
 
 ## Chance of being in each regime 21 trading days later
 
 | | Calm | Normal | Elevated | Stressed |
 |---|---|---|---|---|
-| Calm | 56% | 34% | 8% | 1% |
-| Normal | 30% | 43% | 25% | 2% |
-| Elevated | 16% | 34% | 39% | 11% |
-| Stressed | 3% | 1% | 24% | 72% |
+| Calm | 56% | 34% | 9% | 2% |
+| Normal | 31% | 42% | 26% | 1% |
+| Elevated | 16% | 35% | 37% | 12% |
+| Stressed | 4% | 2% | 24% | 71% |
 
 ## Config
 
